@@ -199,3 +199,25 @@ untrusted.
   [GOG Database](https://www.gogdb.org/), a third-party catalogue with stable
   links.
 - The default label is `GOG`.
+
+### World of Warcraft: Forever (`wow`)
+
+`gameplot scrape wow` reads RoadToSixty’s local account rosters after logout.
+To include it in future pipeline runs, add `wow` to your usual source list once,
+for example `gameplot pipeline steam,psn:uk,psn,xbox,gog,wow`.
+
+The default directory is `/Applications/World of Warcraft/_forever_/WTF/Account`.
+Set `WOW_ACCOUNT_DIR` in `.env` for another installation. A suffixed source
+requires its own directory, e.g. `WOW_ACCOUNT_DIR_ALT` for `wow:alt`.
+Use each installation only once.
+
+The scraper combines characters across account folders into one Battle.net
+game, using the latest saved record per character and excluding pre-launch
+characters. It estimates hours from the last timed level plus subsequent
+logged sessions, keeping the server counter if higher. Last played is the
+latest recorded sighting in UTC. Only the game total and date are exported
+alongside standard game metadata.
+
+Characters never recorded here are absent. Missing session events can
+undercount playtime. If a recorded character has no counter yet, log into
+that character, run `/played` and log out to save it.
