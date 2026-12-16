@@ -12,8 +12,8 @@
     "game": "Warhammer 40,000: Rogue Trader",
     "platform": "Steam",
     "source": "steam",
-    "lastPlayed": "2026-09-20",
-    "hoursPlayed": 414.8,
+    "lastPlayed": "2026-12-12",
+    "hoursPlayed": 416.3,
     "id": 2186680,
     "url": "https://store.steampowered.com/app/2186680"
   },
@@ -30,8 +30,8 @@
     "game": "Divinity: Original Sin 2",
     "platform": "Steam",
     "source": "steam",
-    "lastPlayed": "2026-10-22",
-    "hoursPlayed": 259.4,
+    "lastPlayed": "2026-12-03",
+    "hoursPlayed": 266.4,
     "id": 435150,
     "url": "https://store.steampowered.com/app/435150"
   },
@@ -48,8 +48,8 @@
     "game": "Baldur's Gate 3",
     "platform": "Steam",
     "source": "steam",
-    "lastPlayed": "2026-10-25",
-    "hoursPlayed": 150.9,
+    "lastPlayed": "2026-12-06",
+    "hoursPlayed": 151,
     "id": 1086940,
     "url": "https://store.steampowered.com/app/1086940"
   },
@@ -1557,6 +1557,15 @@
     "url": "https://store.steampowered.com/app/327410"
   },
   {
+    "game": "Hillthorn",
+    "platform": "Steam",
+    "source": "steam",
+    "lastPlayed": "2026-11-25",
+    "hoursPlayed": 1.5,
+    "id": 3504050,
+    "url": "https://store.steampowered.com/app/3504050"
+  },
+  {
     "game": "Monster Train 2",
     "platform": "Steam",
     "source": "steam",
@@ -1818,6 +1827,15 @@
     "url": "https://store.steampowered.com/app/214170"
   },
   {
+    "game": "Forbidden Solitaire",
+    "platform": "Steam",
+    "source": "steam",
+    "lastPlayed": "2026-12-02",
+    "hoursPlayed": 0.7,
+    "id": 3414580,
+    "url": "https://store.steampowered.com/app/3414580"
+  },
+  {
     "game": "Stellaris",
     "platform": "Steam",
     "source": "steam",
@@ -1951,6 +1969,15 @@
     "hoursPlayed": 0.4,
     "id": 31270,
     "url": "https://store.steampowered.com/app/31270"
+  },
+  {
+    "game": "Shadows of the Afterland",
+    "platform": "Steam",
+    "source": "steam",
+    "lastPlayed": "2026-12-02",
+    "hoursPlayed": 0.4,
+    "id": 2506100,
+    "url": "https://store.steampowered.com/app/2506100"
   },
   {
     "game": "Starseed Pilgrim",
@@ -2169,6 +2196,15 @@
     "url": "https://store.steampowered.com/app/31280"
   },
   {
+    "game": "Queen's Domain",
+    "platform": "Steam",
+    "source": "steam",
+    "lastPlayed": "2026-12-02",
+    "hoursPlayed": 0.2,
+    "id": 1799840,
+    "url": "https://store.steampowered.com/app/1799840"
+  },
+  {
     "game": "Stacking",
     "platform": "Steam",
     "source": "steam",
@@ -2194,6 +2230,15 @@
     "hoursPlayed": 0.2,
     "id": 1089980,
     "url": "https://store.steampowered.com/app/1089980"
+  },
+  {
+    "game": "The Message from Deep Space",
+    "platform": "Steam",
+    "source": "steam",
+    "lastPlayed": "2026-11-02",
+    "hoursPlayed": 0.2,
+    "id": 4080030,
+    "url": "https://store.steampowered.com/app/4080030"
   },
   {
     "game": "The Mirror Lied",
@@ -2401,6 +2446,15 @@
     "hoursPlayed": 0,
     "id": 211400,
     "url": "https://store.steampowered.com/app/211400"
+  },
+  {
+    "game": "Rue Valley",
+    "platform": "Steam",
+    "source": "steam",
+    "lastPlayed": "2026-12-02",
+    "hoursPlayed": 0,
+    "id": 2126190,
+    "url": "https://store.steampowered.com/app/2126190"
   },
   {
     "game": "Sam & Max 302: The Tomb of Sammun-Mak",
@@ -2763,6 +2817,15 @@
     "url": "https://store.playstation.com/concept/229826"
   },
   {
+    "game": "Grand Theft Auto VI",
+    "platform": "PS5",
+    "source": "psn",
+    "lastPlayed": "2026-12-05",
+    "hoursPlayed": 16.9,
+    "id": 10000730,
+    "url": "https://store.playstation.com/concept/10000730"
+  },
+  {
     "game": "Warhammer 40,000: Rogue Trader",
     "platform": "PS5",
     "source": "psn",
@@ -2880,6 +2943,15 @@
     "url": "https://store.playstation.com/concept/229797"
   },
   {
+    "game": "Nidhogg",
+    "platform": "PS5",
+    "source": "psn",
+    "lastPlayed": "2026-12-04",
+    "hoursPlayed": 6,
+    "id": 203056,
+    "url": "https://store.playstation.com/concept/203056"
+  },
+  {
     "game": "God of War",
     "platform": "PS5",
     "source": "psn",
@@ -2896,15 +2968,6 @@
     "hoursPlayed": 5.1,
     "id": 10000237,
     "url": "https://store.playstation.com/concept/10000237"
-  },
-  {
-    "game": "Nidhogg",
-    "platform": "PS5",
-    "source": "psn",
-    "lastPlayed": "2025-06-08",
-    "hoursPlayed": 5,
-    "id": 203056,
-    "url": "https://store.playstation.com/concept/203056"
   },
   {
     "game": "The Ascent",
@@ -3987,7 +4050,7 @@
     "url": "https://gogdb.org/product/1207666303"
   },
   {
-    "game": "Sanitarium",
+    "game": "Sanitarium (Legacy)",
     "platform": "GOG",
     "source": "gog",
     "lastPlayed": null,
@@ -4286,19 +4349,19 @@
   {
     "game": "The Stanley Parable Demo",
     "platform": "Steam",
+    "source": "steam",
     "lastPlayed": "2020-12-04",
     "hoursPlayed": 2,
     "id": 247750,
-    "url": "https://store.steampowered.com/app/247750",
-    "source": "steam"
+    "url": "https://store.steampowered.com/app/247750"
   },
   {
     "game": "Titanium Court Demo",
     "platform": "Steam",
+    "source": "steam",
     "lastPlayed": "2026-06-08",
     "hoursPlayed": 0.3,
     "id": 4210280,
-    "url": "https://store.steampowered.com/app/4210280",
-    "source": "steam"
+    "url": "https://store.steampowered.com/app/4210280"
   }
 ]

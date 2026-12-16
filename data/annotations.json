@@ -1128,6 +1128,12 @@
     ]
   },
   {
+    "game": "Forbidden Solitaire",
+    "rating": null,
+    "status": "Active",
+    "tags": []
+  },
+  {
     "game": "Fran Bow",
     "rating": 4.8,
     "status": "Abandoned",
@@ -1256,6 +1262,12 @@
   },
   {
     "game": "Gothic 1 Remake",
+    "rating": null,
+    "status": "Active",
+    "tags": []
+  },
+  {
+    "game": "Grand Theft Auto VI",
     "rating": null,
     "status": "Active",
     "tags": []
@@ -1408,6 +1420,15 @@
     "rating": 6.8,
     "status": "Complete",
     "tags": [
+      "Puzzle"
+    ]
+  },
+  {
+    "game": "Hillthorn",
+    "rating": 5.8,
+    "status": "Abandoned",
+    "tags": [
+      "Adventure",
       "Puzzle"
     ]
   },
@@ -2300,6 +2321,12 @@
     }
   },
   {
+    "game": "Queen's Domain",
+    "rating": null,
+    "status": "Active",
+    "tags": []
+  },
+  {
     "game": "Resonance",
     "rating": 7.8,
     "status": "Complete",
@@ -2343,6 +2370,17 @@
       "Interactive Fiction",
       "RPG"
     ]
+  },
+  {
+    "game": "Rue Valley",
+    "rating": null,
+    "status": "Unplayed",
+    "tags": [],
+    "playtime": {
+      "Steam": {
+        "hoursPlayed": 0
+      }
+    }
   },
   {
     "game": "Rusty Lake Hotel",
@@ -2688,6 +2726,16 @@
     ],
     "aliases": [
       "Shadowrun: Hong Kong - Extended Edition"
+    ]
+  },
+  {
+    "game": "Shadows of the Afterland",
+    "rating": 4.5,
+    "status": "Abandoned",
+    "tags": [
+      "Adventure",
+      "Comedy",
+      "Puzzle"
     ]
   },
   {
@@ -3348,6 +3396,12 @@
         "lastPlayed": "2013-01-01"
       }
     }
+  },
+  {
+    "game": "The Message from Deep Space",
+    "rating": null,
+    "status": "Active",
+    "tags": []
   },
   {
     "game": "The Mirror Lied",
