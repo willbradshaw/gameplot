@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-31T10:40:22.609Z",
+  "generatedAt": "2026-12-16T21:31:57.734Z",
   "games": [
     {
       "game": "80 Days",
@@ -452,14 +452,14 @@
       ],
       "hoursPlayedSingle": [
         242.4,
-        150.9
+        151
       ],
       "lastPlayedSingle": [
         "2026-10-19",
-        "2026-10-25"
+        "2026-12-06"
       ],
-      "hoursPlayedTotal": 393.3,
-      "lastPlayedTotal": "2026-10-25",
+      "hoursPlayedTotal": 393.4,
+      "lastPlayedTotal": "2026-12-06",
       "displayUrl": "https://store.steampowered.com/app/1086940",
       "rating": 9.6,
       "status": "Complete",
@@ -1712,15 +1712,15 @@
         "https://store.playstation.com/concept/232084"
       ],
       "hoursPlayedSingle": [
-        259.4,
+        266.4,
         37
       ],
       "lastPlayedSingle": [
-        "2026-10-22",
+        "2026-12-03",
         "2024-03-31"
       ],
-      "hoursPlayedTotal": 296.4,
-      "lastPlayedTotal": "2026-10-22",
+      "hoursPlayedTotal": 303.4,
+      "lastPlayedTotal": "2026-12-03",
       "displayUrl": "https://store.steampowered.com/app/435150",
       "rating": 8.4,
       "status": "Active",
@@ -2992,6 +2992,33 @@
       ]
     },
     {
+      "game": "Hillthorn",
+      "platforms": [
+        "Steam"
+      ],
+      "ids": [
+        3504050
+      ],
+      "urls": [
+        "https://store.steampowered.com/app/3504050"
+      ],
+      "hoursPlayedSingle": [
+        1.5
+      ],
+      "lastPlayedSingle": [
+        "2026-11-25"
+      ],
+      "hoursPlayedTotal": 1.5,
+      "lastPlayedTotal": "2026-11-25",
+      "displayUrl": "https://store.steampowered.com/app/3504050",
+      "rating": 5.8,
+      "status": "Abandoned",
+      "tags": [
+        "Adventure",
+        "Puzzle"
+      ]
+    },
+    {
       "game": "Hotline Miami",
       "platforms": [
         "Steam"
@@ -3969,13 +3996,13 @@
         "https://store.playstation.com/concept/203056"
       ],
       "hoursPlayedSingle": [
-        9.2
+        10.2
       ],
       "lastPlayedSingle": [
-        "2025-06-08"
+        "2026-12-04"
       ],
-      "hoursPlayedTotal": 9.2,
-      "lastPlayedTotal": "2025-06-08",
+      "hoursPlayedTotal": 10.2,
+      "lastPlayedTotal": "2026-12-04",
       "displayUrl": "https://store.playstation.com/concept/203056",
       "rating": 7.2,
       "status": "Abandoned",
@@ -5652,6 +5679,34 @@
         "Fantasy",
         "RPG",
         "Sci-Fi"
+      ]
+    },
+    {
+      "game": "Shadows of the Afterland",
+      "platforms": [
+        "Steam"
+      ],
+      "ids": [
+        2506100
+      ],
+      "urls": [
+        "https://store.steampowered.com/app/2506100"
+      ],
+      "hoursPlayedSingle": [
+        0.4
+      ],
+      "lastPlayedSingle": [
+        "2026-12-02"
+      ],
+      "hoursPlayedTotal": 0.4,
+      "lastPlayedTotal": "2026-12-02",
+      "displayUrl": "https://store.steampowered.com/app/2506100",
+      "rating": 4.5,
+      "status": "Abandoned",
+      "tags": [
+        "Adventure",
+        "Comedy",
+        "Puzzle"
       ]
     },
     {
@@ -8202,15 +8257,15 @@
         "https://store.playstation.com/concept/10008102"
       ],
       "hoursPlayedSingle": [
-        414.8,
+        416.3,
         15.6
       ],
       "lastPlayedSingle": [
-        "2026-09-20",
+        "2026-12-12",
         "2024-02-24"
       ],
-      "hoursPlayedTotal": 430.4,
-      "lastPlayedTotal": "2026-09-20",
+      "hoursPlayedTotal": 431.9,
+      "lastPlayedTotal": "2026-12-12",
       "displayUrl": "https://store.steampowered.com/app/2186680",
       "rating": 9.2,
       "status": "Complete",
@@ -8439,6 +8494,33 @@
       "tags": [
         "Puzzle",
         "Comedy"
+      ]
+    },
+    {
+      "game": "World of Warcraft: Forever",
+      "platforms": [
+        "Battle.net"
+      ],
+      "ids": [
+        "wow-forever"
+      ],
+      "urls": [
+        null
+      ],
+      "hoursPlayedSingle": [
+        73.5
+      ],
+      "lastPlayedSingle": [
+        "2026-12-16"
+      ],
+      "hoursPlayedTotal": 73.5,
+      "lastPlayedTotal": "2026-12-16",
+      "displayUrl": null,
+      "rating": 8.1,
+      "status": "Active",
+      "tags": [
+        "Fantasy",
+        "RPG"
       ]
     },
     {
