@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:43:45.078Z",
+  "generatedAt": "2026-12-16T21:31:57.734Z",
   "games": [
     {
       "game": "80 Days",
@@ -8494,6 +8494,33 @@
       "tags": [
         "Puzzle",
         "Comedy"
+      ]
+    },
+    {
+      "game": "World of Warcraft: Forever",
+      "platforms": [
+        "Battle.net"
+      ],
+      "ids": [
+        "wow-forever"
+      ],
+      "urls": [
+        null
+      ],
+      "hoursPlayedSingle": [
+        73.5
+      ],
+      "lastPlayedSingle": [
+        "2026-12-16"
+      ],
+      "hoursPlayedTotal": 73.5,
+      "lastPlayedTotal": "2026-12-16",
+      "displayUrl": null,
+      "rating": 8.1,
+      "status": "Active",
+      "tags": [
+        "Fantasy",
+        "RPG"
       ]
     },
     {

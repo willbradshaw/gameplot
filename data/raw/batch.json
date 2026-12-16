@@ -4347,6 +4347,15 @@
     "url": "https://gogdb.org/product/1207661523"
   },
   {
+    "game": "World of Warcraft: Forever",
+    "platform": "Battle.net",
+    "source": "wow",
+    "lastPlayed": "2026-12-16",
+    "hoursPlayed": 73.5,
+    "id": "wow-forever",
+    "url": null
+  },
+  {
     "game": "The Stanley Parable Demo",
     "platform": "Steam",
     "source": "steam",
