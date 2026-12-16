@@ -21,6 +21,7 @@
   --platform-switch: #96ceb4;
   --platform-xbox: #85e34a;
   --platform-gog: #fc7eff;
+  --platform-battlenet: #00b4d8;
   --platform-steam: #7ebbff;
 }
 
@@ -783,6 +784,10 @@
 
 .gameplot .platform-badge[data-platform="GOG"] {
   color: var(--platform-gog);
+}
+
+.gameplot .platform-badge[data-platform="Battle.net"] {
+  color: var(--platform-battlenet);
 }
 
 .gameplot .platform-badge[data-platform="Steam"] {

@@ -15,9 +15,11 @@ import { suffixedEnvVar, suffixedFile, writeRawGames } from './common.js';
 import { GOG_PLATFORM, scrapeGogAccount } from './gog.js';
 import { PSN_PLATFORM, scrapePsnAccount } from './psn.js';
 import { STEAM_PLATFORM, scrapeSteamAccount } from './steam.js';
+import { scrapeWowAccount, WOW_PLATFORM } from './wow.js';
 import { scrapeXboxAccount, XBOX_PLATFORM } from './xbox.js';
 
 const REGISTRY = {
+  wow: { scrape: scrapeWowAccount, label: WOW_PLATFORM },
   psn: { scrape: scrapePsnAccount, label: PSN_PLATFORM },
   steam: { scrape: scrapeSteamAccount, label: STEAM_PLATFORM },
   xbox: { scrape: scrapeXboxAccount, label: XBOX_PLATFORM },
