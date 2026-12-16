@@ -16,7 +16,7 @@ const run = (...args) => promisify(execFile)(process.execPath, [BIN, ...args]);
 
 test('gameplot --help lists the scrape, process and annotate commands', async () => {
   const { stdout } = await run('--help');
-  assert.match(stdout, /scrape\s+download online playtime data/);
+  assert.match(stdout, /scrape\s+collect playtime data/);
   assert.match(stdout, /process \[options\] \[input\]\s+combine scraped playtime data/);
   assert.match(stdout, /annotate \[options\] \[input\]\s+fill in missing statuses, ratings and tags/);
 });
@@ -42,6 +42,7 @@ test('gameplot scrape --help lists the platforms', async () => {
   assert.match(stdout, /psn \[options\]\s+download from PlayStation Network/);
   assert.match(stdout, /steam \[options\]\s+download from Steam/);
   assert.match(stdout, /xbox \[options\]\s+download from Xbox/);
+  assert.match(stdout, /wow \[options\]\s+read WoW Forever playtime/);
   assert.match(stdout, /gog \[options\]\s+download from GOG/);
   assert.match(stdout, /batch \[options\] \[sources\]\s+download from several sources into one file/);
 });

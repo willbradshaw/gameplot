@@ -18,6 +18,7 @@ import { writeRawGames } from '../scrape/common.js';
 import { GOG_PLATFORM, gogOutputFile, scrapeGogAccount } from '../scrape/gog.js';
 import { PSN_PLATFORM, psnOutputFile, scrapePsnAccount } from '../scrape/psn.js';
 import { STEAM_PLATFORM, scrapeSteamAccount, steamOutputFile } from '../scrape/steam.js';
+import { scrapeWowAccount, WOW_PLATFORM, wowOutputFile } from '../scrape/wow.js';
 import { scrapeXboxAccount, XBOX_PLATFORM, xboxOutputFile } from '../scrape/xbox.js';
 import { parseSuffix } from './options.js';
 
@@ -54,6 +55,14 @@ const PLATFORMS = [
     defaultPlatform: GOG_PLATFORM,
     outputFile: gogOutputFile,
     scrape: scrapeGogAccount,
+  },
+  {
+    name: 'wow',
+    summary: 'read WoW Forever playtime from RoadToSixty',
+    description: 'read World of Warcraft: Forever playtime from local RoadToSixty saved variables',
+    defaultPlatform: WOW_PLATFORM,
+    outputFile: wowOutputFile,
+    scrape: scrapeWowAccount,
   },
 ];
 const withLogOptions = (command) =>
@@ -108,6 +117,6 @@ const batch = withLogOptions(
   await runScrapeBatch({ given, suffix: opts.suffix, out: opts.out, log });
 });
 
-export const scrapeCommand = new Command('scrape').description('download online playtime data');
+export const scrapeCommand = new Command('scrape').description('collect playtime data');
 for (const spec of PLATFORMS) scrapeCommand.addCommand(platformCommand(spec));
 scrapeCommand.addCommand(batch);

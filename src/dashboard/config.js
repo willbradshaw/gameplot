@@ -2,6 +2,7 @@
 
 // Platform colors mapping
 export const PLATFORM_COLORS = {
+  'Battle.net': 'var(--platform-battlenet)',
   PS5: 'var(--platform-ps5)',
   Switch: 'var(--platform-switch)',
   Xbox: 'var(--platform-xbox)',
